@@ -1,0 +1,49 @@
+name: Something's Broken
+description: Something on sub.vote doesn't work the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for letting us know. Please don't include anything private, such as passwords or codes from your address bar.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Where it happened, for example /lirik/results.
+      placeholder: /lirik/results
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What Happened
+      description: What you did and what went wrong. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What You Expected
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: You Were Signed In As
+      options:
+        - A viewer
+        - A moderator
+        - The channel's owner
+        - Not signed in
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and Device
+      placeholder: Chrome on Windows, Safari on iPhone
+  - type: input
+    id: version
+    attributes:
+      label: Site Version
+      description: Filled in by the Report an Issue link on sub.vote. Leave it as it is.

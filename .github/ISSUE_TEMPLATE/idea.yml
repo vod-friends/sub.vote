@@ -1,0 +1,21 @@
+name: Idea
+description: Something sub.vote could do, or do better.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The Idea
+      description: What you'd like sub.vote to do.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why It Helps
+      description: Who it's for and what it would make easier.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Where on sub.vote it fits, if anywhere.
