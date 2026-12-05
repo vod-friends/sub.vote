@@ -19,3 +19,8 @@ body:
     attributes:
       label: Page
       description: Where on sub.vote it fits, if anywhere.
+  - type: input
+    id: version
+    attributes:
+      label: Site Version
+      description: Filled in by the Report an Issue link on sub.vote. Leave it as it is.

@@ -41,6 +41,7 @@ body:
     id: browser
     attributes:
       label: Browser and Device
+      description: Filled in by the Report an Issue link on sub.vote. Change it if it's wrong.
       placeholder: Chrome on Windows, Safari on iPhone
   - type: input
     id: version
