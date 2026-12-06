@@ -1,6 +1,7 @@
 name: Idea
 description: Something sub.vote could do, or do better.
 labels: [idea]
+type: Feature
 body:
   - type: textarea
     id: idea

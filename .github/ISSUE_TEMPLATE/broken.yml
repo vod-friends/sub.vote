@@ -1,6 +1,7 @@
 name: Something's Broken
 description: Something on sub.vote doesn't work the way it should.
 labels: [bug]
+type: Bug
 body:
   - type: markdown
     attributes:
